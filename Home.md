@@ -13,6 +13,7 @@
 
 #### 用户定义
 *[插件Custom清理函数定义参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6Custom%E6%B8%85%E7%90%86%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E5%8F%82%E8%80%83)
+*[DismCreateInstance2](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/DismCreateInstance2)
 
 #### 回调
 *[清理回调函数定义参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%B8%85%E7%90%86%E5%9B%9E%E8%B0%83%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E5%8F%82%E8%80%83)
