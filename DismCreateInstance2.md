@@ -22,3 +22,6 @@ HRESULT WINAPI DismCreateInstance2(
 
 ### 返回值
 如果函数执行成功，请返回 S_OK，其他任何值都表示错误
+
+### 注意
+该函数需要导出为符号
