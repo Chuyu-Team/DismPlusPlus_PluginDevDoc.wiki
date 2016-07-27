@@ -1,8 +1,8 @@
-### 主页
+## Dism++插件开发文档
 
-### 开发环境需求
-
-### 简易的开发教程
+### 上手
+*[开发环境需求](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82)
+*[简易的开发教程](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E7%AE%80%E6%98%93%E7%9A%84%E5%BC%80%E5%8F%91%E6%95%99%E7%A8%8B)
 
 ### 参考
 *[插件信息文件编写参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6%E4%BF%A1%E6%81%AF%E6%96%87%E4%BB%B6%E7%BC%96%E5%86%99%E5%8F%82%E8%80%83)
