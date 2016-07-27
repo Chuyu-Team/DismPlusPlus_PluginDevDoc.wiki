@@ -5,7 +5,8 @@
 HRESULT WINAPI DismCreateInstance2(
 	_In_ DismSession Session,
 	_In_ const GUID& InstanceIID,
-	_Out_ void** ppInstance);
+	_Out_ void** ppInstance
+);
 ```
 
 ### 参数释义
