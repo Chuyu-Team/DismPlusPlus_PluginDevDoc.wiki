@@ -10,7 +10,7 @@
 * [插件自定义规则文件参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6%E8%87%AA%E5%AE%9A%E4%B9%89%E8%A7%84%E5%88%99%E6%96%87%E4%BB%B6%E5%8F%82%E8%80%83)
 
 #### 用户定义
-* [插件Custom清理函数定义参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6Custom%E6%B8%85%E7%90%86%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E5%8F%82%E8%80%83)
+* [插件Custom清理函数定义参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6Custom%E6%B8%85%E7%90%86%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E5%8F)
 * [DismCreateInstance2](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/DismCreateInstance2)
 
 #### 回调
