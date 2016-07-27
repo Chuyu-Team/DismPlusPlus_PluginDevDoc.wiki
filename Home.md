@@ -6,3 +6,5 @@
 
 ### 参考
 *[插件信息文件编写参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6%E4%BF%A1%E6%81%AF%E6%96%87%E4%BB%B6%E7%BC%96%E5%86%99%E5%8F%82%E8%80%83)
+
+*[插件自定义规则文件参考](https://github.com/Chuyu-Team/DismPlusPlus_PluginDevDoc/wiki/%E6%8F%92%E4%BB%B6%E8%87%AA%E5%AE%9A%E4%B9%89%E8%A7%84%E5%88%99%E6%96%87%E4%BB%B6%E5%8F%82%E8%80%83)
