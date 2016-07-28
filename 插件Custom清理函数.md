@@ -9,7 +9,8 @@ HRESULT WINAPI 你自己起的Custom清理函数名(
   _Reserved_ DWORD Flags,
   _In_opt_ UINT64 *CleanUpSpace,
   _In_ DismCallBack CallBack,
-  _In_ LPVOID UserData);
+  _In_ LPVOID UserData
+);
 ```
 
 ### 参数释义
